@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# pi-task.sh — 让 agy（Antigravity CLI）把一个完整子任务交给 pi（Google AI Ultra 独立额度）执行。
-# pi-task.sh — Lets agy (Antigravity CLI) hand a self-contained subtask to Pi on the Google AI Ultra allowance.
+# pi-task.sh — 让 agy / Claude Code / Codex 把一个完整子任务交给 pi（Google AI Ultra 独立额度）执行。
+# pi-task.sh — Lets agy / Claude Code / Codex hand a self-contained subtask to Pi on the Google AI Ultra allowance.
 # 职责：统一入口 + 防护（登录预检、超时、只读默认、改动范围限定在 git 仓库、输出截断、日志保留上限）。
 # 为什么要包一层：直接 `pi -p` 没有超时，卡住会让调用方无限等待；输出过长会反吃调用方上下文；
 # pi 默认写文件/执行命令不弹确认，需要在入口处收紧。

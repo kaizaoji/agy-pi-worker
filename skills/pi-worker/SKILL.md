@@ -1,20 +1,26 @@
 ---
 name: pi-worker
-description: Delegate a self-contained coding subtask to the local Pi coding agent signed in with a Google AI Ultra plan (Gemini 4, a separate monthly allowance), to save agy's own quota. 把完整的编码子任务交给本机已用 Google AI Ultra 登录的 Pi（Gemini 4 独立月度额度）执行，节省 agy 自身额度。Use when the user says "let pi do it", "use the Ultra allowance", "save quota", or when quota is tight and the task is broad read-only analysis, long log/code investigation, code review, or rule-based batch edits.
+description: Delegate a self-contained coding subtask to the local Pi coding agent signed in with a Google AI Ultra plan (Gemini 4, a separate monthly allowance), to save the calling tool's own quota (agy, Claude Code or Codex). 把完整的编码子任务交给本机已用 Google AI Ultra 登录的 Pi（Gemini 4 独立月度额度）执行，节省当前工具（agy / Claude Code / Codex）自身额度。Use when the user says "let pi do it", "use the Ultra allowance", "save quota", or when quota is tight and the task is broad read-only analysis, long log/code investigation, code review, or rule-based batch edits.
 ---
 
 # pi-worker
 
-Pi is the official Pi coding agent installed on this machine and signed in with a Google AI Ultra plan. Its allowance is separate from agy's.
+Pi is the official Pi coding agent installed on this machine and signed in with a Google AI Ultra plan. Its allowance is separate from agy's, Claude Code's and Codex's.
 **Always call Pi through the bundled script, never run `pi -p` directly** — the script adds a sign-in preflight, a timeout, read-only by default, and output truncation.
 
-pi 是本机安装的官方 Pi 编程代理，已用 Google AI Ultra 计划登录，额度与 agy 互不相干。
+pi 是本机安装的官方 Pi 编程代理，已用 Google AI Ultra 计划登录，额度与 agy、Claude Code、Codex 互不相干。
 **一律通过本 skill 自带的脚本调用，不要直接运行 `pi -p`**（脚本负责登录预检、超时、默认只读、输出截断）。
 
-Script / 脚本（referred to as `PI_TASK` below / 下文记作 `PI_TASK`）：
-```bash
-~/.gemini/config/skills/pi-worker/scripts/pi-task.sh
-```
+Script / 脚本：`scripts/pi-task.sh` inside this skill's own folder（本 skill 目录下的 `scripts/pi-task.sh`，下文记作 `PI_TASK`）. Default locations / 默认位置：
+
+| Tool / 工具 | Path / 路径 |
+|---|---|
+| agy | `~/.gemini/config/skills/pi-worker/scripts/pi-task.sh` |
+| Claude Code | `~/.claude/skills/pi-worker/scripts/pi-task.sh` |
+| Codex | `~/.agents/skills/pi-worker/scripts/pi-task.sh` |
+
+Pi needs network access and writes to `~/.pi/` and `~/.cache/pi-task/`. If your tool runs commands in a sandbox (e.g. Codex, agy), the first attempt may fail; request elevated / sandbox-bypass permission and let the user approve.
+Pi 需要联网，并会写入 `~/.pi/` 与 `~/.cache/pi-task/`。若当前工具在沙箱里执行命令（如 Codex、agy），首次调用可能失败，此时申请提升权限或绕过沙箱，由用户批准。
 
 ## When to use / 何时用
 - Use: the user explicitly asks for Pi; or quota is tight and the task is broad read-only analysis, long log/code investigation, code review, or rule-based batch edits.
