@@ -31,7 +31,7 @@ A Google AI Ultra subscription includes a **separate monthly allowance** for Gem
 Paste this into agy, Claude Code or Codex and it will check your environment, install Pi and the skill, and run a smoke test — asking you before anything global and leaving the Google sign-in to you:
 
 ```text
-Read https://raw.githubusercontent.com/kaizaoji/agy-pi-worker/main/INSTALL_FOR_AI.md and follow it to install agy-pi-worker.
+Read https://raw.githubusercontent.com/kaizaoji/agy-pi-worker/main/AGENT.md and follow it to install agy-pi-worker.
 ```
 
 Prefer to do it yourself? Follow the manual steps below.

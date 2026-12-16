@@ -29,7 +29,7 @@ Google AI Ultra 订阅包含一份**独立的月度额度**，可在 Google 官�
 把下面这句话发给 agy、Claude Code 或 Codex，它会检查环境、安装 Pi 和 skill 并试跑一次；安装全局依赖前会先征求你的同意，Google 登录由你本人完成：
 
 ```text
-阅读 https://raw.githubusercontent.com/kaizaoji/agy-pi-worker/main/INSTALL_FOR_AI.md 并按其中的说明安装 agy-pi-worker。
+阅读 https://raw.githubusercontent.com/kaizaoji/agy-pi-worker/main/AGENT.md 并按其中的说明安装 agy-pi-worker。
 ```
 
 想自己动手？按下面的手动步骤操作即可。
