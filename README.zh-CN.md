@@ -24,6 +24,18 @@ Google AI Ultra 订阅包含一份**独立的月度额度**，可在 Google 官�
 
 ---
 
+## 让 AI 一键安装
+
+把下面这句话发给 agy、Claude Code 或 Codex，它会检查环境、安装 Pi 和 skill 并试跑一次；安装全局依赖前会先征求你的同意，Google 登录由你本人完成：
+
+```text
+阅读 https://raw.githubusercontent.com/kaizaoji/agy-pi-worker/main/INSTALL_FOR_AI.md 并按其中的说明安装 agy-pi-worker。
+```
+
+想自己动手？按下面的手动步骤操作即可。
+
+---
+
 ## 合规说明（务必先读）
 
 - Google 的试点允许**个人 Google AI Ultra 订阅者**（及家庭组付费主号）在 Amp、fx、Hermes Agent、omp、OpenClaw、OpenCode、**Pi** 共 7 款工具中使用独立额度，**试点至 2027-01-09**，之后的规则以 Google 公告为准。Workspace、企业版、Pro 计划不适用。

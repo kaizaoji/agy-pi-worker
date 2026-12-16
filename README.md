@@ -26,6 +26,18 @@ A Google AI Ultra subscription includes a **separate monthly allowance** for Gem
 
 ---
 
+## Install with your AI agent
+
+Paste this into agy, Claude Code or Codex and it will check your environment, install Pi and the skill, and run a smoke test — asking you before anything global and leaving the Google sign-in to you:
+
+```text
+Read https://raw.githubusercontent.com/kaizaoji/agy-pi-worker/main/INSTALL_FOR_AI.md and follow it to install agy-pi-worker.
+```
+
+Prefer to do it yourself? Follow the manual steps below.
+
+---
+
 ## Compliance (read first)
 
 - Google's pilot lets **individual Google AI Ultra subscribers** (and family plan managers) use a separate allowance in 7 tools: Amp, fx, Hermes Agent, omp, OpenClaw, OpenCode and **Pi**. **The pilot runs until 2027-01-09**; after that, follow Google's announcements. Workspace, business and Pro plans are not eligible.
